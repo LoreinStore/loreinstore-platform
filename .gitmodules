@@ -1,0 +1,9 @@
+[submodule ".github"]
+	path = .github
+	url = https://github.com/LoreinStore/.github.git
+[submodule "blueprints"]
+	path = blueprints
+	url = https://github.com/LoreinStore/blueprints.git
+[submodule "lorein-shop"]
+	path = lorein-shop
+	url = https://github.com/LoreinStore/lorein-shop.git
