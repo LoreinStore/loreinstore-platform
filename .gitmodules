@@ -7,3 +7,6 @@
 [submodule "lorein-shop"]
 	path = lorein-shop
 	url = https://github.com/LoreinStore/lorein-shop.git
+[submodule "loreinstore-proxy-gateway"]
+	path = loreinstore-proxy-gateway
+	url = https://github.com/LoreinStore/loreinstore-proxy-gateway.git
